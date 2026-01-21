@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cute Checklist ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background">
+        <div class="decoration cloud1">☁️</div>
+        <div class="decoration cloud2">☁️</div>
+        <div class="decoration star">⭐</div>
+        <div class="decoration heart">💖</div>
+        
+        <div class="cute-container">
+            <div class="header">
+                <h1><i class="fas fa-star"></i> My Cute Checklist <i class="fas fa-star"></i></h1>
+                <p class="subtitle">Finish your tasks with joy! ✨</p>
+            </div>
+            
+            <ul class="checklist">
+                <li>
+                    <label class="check-item">
+                        <input type="checkbox" class="cute-checkbox">
+                        <span class="checkmark"><i class="fas fa-check"></i></span>
+                        <input type="text" class="cute-input" placeholder="💕 Add your first task..." value="Buy flowers">
+                    </label>
+                </li>
+                <li>
+                    <label class="check-item">
+                        <input type="checkbox" class="cute-checkbox" checked>
+                        <span class="checkmark"><i class="fas fa-check"></i></span>
+                        <input type="text" class="cute-input" placeholder="✨ Add another task..." value="Call grandma">
+                    </label>
+                </li>
+                <li>
+                    <label class="check-item">
+                        <input type="checkbox" class="cute-checkbox">
+                        <span class="checkmark"><i class="fas fa-check"></i></span>
+                        <input type="text" class="cute-input" placeholder="🎀 Add another task..." value="Draw something cute">
+                    </label>
+                </li>
+                <li>
+                    <label class="check-item">
+                        <input type="checkbox" class="cute-checkbox">
+                        <span class="checkmark"><i class="fas fa-check"></i></span>
+                        <input type="text" class="cute-input" placeholder="🌸 Add another task..." value="Eat a cupcake">
+                    </label>
+                </li>
+            </ul>
+            
+            <button class="add-button">
+                <i class="fas fa-plus-circle"></i> Add New Item
+            </button>
+            
+            <div class="footer">
+                <p class="encouragement">You're doing amazing! 💪</p>
+                <div class="progress">
+                    <div class="progress-bar"></div>
+                    <span>/4 tasks completed</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
